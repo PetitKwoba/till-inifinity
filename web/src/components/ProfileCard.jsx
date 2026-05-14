@@ -10,8 +10,13 @@ export function ProfileCard({ profile, className = '', onOpen }) {
       onKeyDown={(event) => {
         if (onOpen && (event.key === 'Enter' || event.key === ' ')) onOpen();
       }}
+      style={{ userSelect: 'none' }}
     >
-      <img src={profile.photo} alt={`${profile.name}'s profile`} />
+      <img 
+        src={profile.photo} 
+        alt={`${profile.name}'s profile`}
+        style={{ pointerEvents: 'none' }}
+      />
       <div className="card-body">
         <div className="card-topline">
           <div>
