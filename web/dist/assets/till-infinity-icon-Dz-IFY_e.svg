@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Till Infinity</title>
+  <desc id="desc">Infinity symbol and heart brand mark.</desc>
+  <path d="M128 30 L128 226" fill="none" stroke="#FF6B6B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M80 80 Q60 65 50 80 Q40 95 60 110 Q80 125 100 110 Q120 95 100 80 Q85 65 80 80 M100 110 Q120 95 140 110 Q160 125 180 110 Q200 95 180 80 Q160 65 140 80 Q120 95 100 110" fill="#20B2AA" fill-rule="evenodd"/>
+  <path d="M128 140 C100 120 70 140 70 165 C70 190 100 215 128 235 C156 215 186 190 186 165 C186 140 156 120 128 140 Z" fill="#4A90E2"/>
+</svg>

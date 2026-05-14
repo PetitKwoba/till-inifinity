@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/tillinfinity/app/data/local/dao/UserDao.kt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/tillinfinity/app/data/local/dao/UserDao.kt" />
+              <option name="updatedContent" value="package com.tillinfinity.app.data.local.dao&#10;&#10;import androidx.room.*&#10;import com.tillinfinity.app.data.local.entity.UserEntity&#10;import kotlinx.coroutines.flow.Flow&#10;&#10;@Dao&#10;interface UserDao {&#10;    @Insert(onConflict = OnConflictStrategy.REPLACE)&#10;    suspend fun insert(user: UserEntity): Long&#10;&#10;    @Update&#10;    suspend fun update(user: UserEntity)&#10;&#10;    @Delete&#10;    suspend fun delete(user: UserEntity)&#10;&#10;    @Query(&quot;DELETE FROM users WHERE id = :userId&quot;)&#10;    suspend fun deleteById(userId: Int)&#10;&#10;    @Query(&quot;SELECT * FROM users WHERE id = :userId&quot;)&#10;    suspend fun getUserById(userId: Int): UserEntity?&#10;&#10;    @Query(&quot;SELECT * FROM users WHERE email = :email LIMIT 1&quot;)&#10;    suspend fun getUserByEmail(email: String): UserEntity?&#10;&#10;    @Query(&quot;SELECT * FROM users WHERE isCurrentUser = 1 LIMIT 1&quot;)&#10;    fun getCurrentUser(): Flow&lt;UserEntity?&gt;&#10;&#10;    @Query(&quot;SELECT * FROM users&quot;)&#10;    fun getAllUsers(): Flow&lt;List&lt;UserEntity&gt;&gt;&#10;&#10;    @Query(&quot;DELETE FROM users&quot;)&#10;    suspend fun deleteAll()&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/tillinfinity/app/data/local/entity/UserEntity.kt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/tillinfinity/app/data/local/entity/UserEntity.kt" />
+              <option name="updatedContent" value="package com.tillinfinity.app.data.local.entity&#10;&#10;import androidx.room.Entity&#10;import androidx.room.PrimaryKey&#10;&#10;@Entity(tableName = &quot;users&quot;)&#10;data class UserEntity(&#10;    @PrimaryKey(autoGenerate = true)&#10;    val id: Int = 0,&#10;    val name: String,&#10;    val age: Int,&#10;    val gender: String,&#10;    val city: String,&#10;    val country: String,&#10;    val email: String,&#10;    val password: String,&#10;    val bio: String,&#10;    val isCurrentUser: Boolean = false&#10;)&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

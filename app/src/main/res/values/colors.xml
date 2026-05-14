@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary - Soft Blue -->
+    <color name="primary">#4A90E2</color>
+    <color name="primary_light">#6BA3F5</color>
+    <color name="primary_dark">#2E5CB8</color>
+
+    <!-- Secondary - Teal -->
+    <color name="secondary">#20B2AA</color>
+    <color name="secondary_light">#48D1CC</color>
+    <color name="secondary_dark">#008080</color>
+
+    <!-- Accent - Warm Coral -->
+    <color name="accent">#FF6B6B</color>
+    <color name="accent_light">#FF8787</color>
+    <color name="accent_dark">#E53E3E</color>
+
+    <!-- Background & Surfaces -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F5F5F5</color>
+    <color name="surface_light">#FAFAFA</color>
+
+    <!-- Text -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_light">#9E9E9E</color>
+
+    <!-- Legacy colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

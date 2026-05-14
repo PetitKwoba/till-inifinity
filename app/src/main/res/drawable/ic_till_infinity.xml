@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="256dp"
+    android:height="256dp"
+    android:viewportWidth="256"
+    android:viewportHeight="256">
+
+    <!-- Vertical Coral Line through Center -->
+    <path
+        android:pathData="M 128,30 L 128,226"
+        android:strokeColor="#FF6B6B"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+
+    <!-- Top Infinity Symbol (Teal) -->
+    <path
+        android:pathData="M 80,80 Q 60,65 50,80 Q 40,95 60,110 Q 80,125 100,110 Q 120,95 100,80 Q 85,65 80,80 M 100,110 Q 120,95 140,110 Q 160,125 180,110 Q 200,95 180,80 Q 160,65 140,80 Q 120,95 100,110"
+        android:fillColor="#20B2AA"
+        android:fillType="evenOdd" />
+
+    <!-- Bottom Heart Shape (Soft Blue) -->
+    <path
+        android:pathData="M 128,140 C 100,120 70,140 70,165 C 70,190 100,215 128,235 C 156,215 186,190 186,165 C 186,140 156,120 128,140 Z"
+        android:fillColor="#4A90E2" />
+</vector>
+
